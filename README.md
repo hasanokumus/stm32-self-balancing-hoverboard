@@ -21,3 +21,21 @@ We applied step inputs to the motors and recorded the robot's tilt angle. Using 
 
 ```text
 G(s) = 285.3 / (s² + 0.01178s + 5.765)
+
+We used MATLAB Control System Designer to find initial PID values, then adjusted the controller on the physical robot. We also compared the P, PI, and PID responses using experimental data and Python simulations. The PID controller gave the most stable result in our tests.
+
+## Challenges
+
+During development, we worked through motor current issues, motor driver connections, and converting the MPU6050 readings into a usable tilt angle for the control loop.
+
+## Tools
+
+- Mbed Studio
+- MATLAB System Identification Toolbox
+- MATLAB Control System Designer
+- Python
+- Autodesk Fusion 360
+
+## Project Note
+
+This was a team project completed for a university Control Systems course. The prototype is a small-scale educational robot, not a passenger-carrying vehicle.
