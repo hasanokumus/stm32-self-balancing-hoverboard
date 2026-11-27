@@ -36,7 +36,3 @@ During development, we worked through motor current issues, motor driver connect
 - MATLAB Control System Designer
 - Python
 - Autodesk Fusion 360
-
-## Project Note
-
-This was a team project completed for a university Control Systems course. The prototype is a small-scale educational robot, not a passenger-carrying vehicle.
